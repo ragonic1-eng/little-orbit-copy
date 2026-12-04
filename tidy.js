@@ -3,7 +3,7 @@
 // wrong type. It reads the live plan, so personal edits stay; every change can be unticked, and all of them apply as
 // one undoable step for everyone on the shared trip.
 window.travelTidy=(() => {
- const VERSION=1,KEY='little-orbit-tidy-dismissed',$=id=>document.getElementById(id);
+ const VERSION=1,KEY='little-orbit-copy-tidy-dismissed',$=id=>document.getElementById(id);
  const today=()=>new Date().toISOString().slice(0,10);
  const make=(title,category,duration,extra={})=>({id:uid(),title,notes:'',category,duration,...extra});
  const leg=(title,duration,mode,notes)=>make(title,'travel',duration,{leg:true,mode,notes});

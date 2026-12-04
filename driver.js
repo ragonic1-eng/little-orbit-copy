@@ -23,7 +23,7 @@
     else data=await json('api/rooms/'+encodeURIComponent(room),{headers:{Authorization:'Bearer '+key}});
     if(data.error)throw Error();next=data.trip;nextRevision=data.revision;
    }else{
-    let saved;try{saved=localStorage.getItem('little-orbit-v1')}catch{}
+    let saved;try{saved=localStorage.getItem('little-orbit-copy-v1')}catch{}
     next=saved?JSON.parse(saved):await json('trip.json');
     if(!saved)for(const d of next.days){let cursor=d.start;const cards=[];for(const c of d.cards){if(c.originalStart>cursor)cards.push({title:'A little breathing room',notes:'',category:'break',duration:c.originalStart-cursor});cards.push(c);cursor=(c.originalStart??cursor)+c.duration}d.cards=cards}
     nextRevision=JSON.stringify(next);

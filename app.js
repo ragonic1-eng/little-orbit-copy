@@ -16,7 +16,7 @@ function notify(msg,options={}){
  toast.classList.add('show');clearTimeout(toastTimer);if(!options.error)toastTimer=setTimeout(()=>toast.classList.remove('show'),6500);
  animateElement(toast,[{transform:'translateY(12px)',opacity:0},{transform:'translateY(0)',opacity:1}],{duration:180,easing:'ease-out'});
 }
-function persist(){try{localStorage.setItem('little-orbit-v1',JSON.stringify(state));$('saveStatus').textContent='● Saved on this device';window.orbitSync?.queue();return true}catch(e){$('saveStatus').textContent='Not saved — export your trip';notify('This browser could not save your changes. Export a backup to keep them.',{error:true,action:{label:'Export backup',run:()=>$('export').click()}});return false}}
+function persist(){try{localStorage.setItem('little-orbit-copy-v1',JSON.stringify(state));$('saveStatus').textContent='● Saved on this device';window.orbitSync?.queue();return true}catch(e){$('saveStatus').textContent='Not saved — export your trip';notify('This browser could not save your changes. Export a backup to keep them.',{error:true,action:{label:'Export backup',run:()=>$('export').click()}});return false}}
 function describeChange(before){
  const previous=before.days.flatMap(d=>d.cards),current=state.days.flatMap(d=>d.cards);
  const realAdded=current.find(c=>c.category!=='break'&&!previous.some(p=>p.id===c.id));if(realAdded)return `Added “${realAdded.title}” to your day.`;
@@ -64,7 +64,7 @@ function validateActivityForm(){
 }
 function dateLabel(d,opts){return new Date(d.date+'T12:00:00').toLocaleDateString('en-SG',opts)}
 function render(){
- try{localStorage.setItem('little-orbit-day',String(day))}catch{}
+ try{localStorage.setItem('little-orbit-copy-day',String(day))}catch{}
  scheduleUpdateBanner();window.travelTidy?.banner();
  $('days').innerHTML=state.days.map((d,i)=>`<button class="day-tab ${i===day?'active':''}" data-day="${i}" aria-current="${i===day?'date':'false'}"><span>DAY ${i+1} · ${dateLabel(d,{weekday:'short'}).toUpperCase()}</span><b>${dateLabel(d,{day:'numeric',month:'short'})}</b><small>${esc(d.region)}</small><span class="day-count">${d.cards.filter(c=>c.category!=='break').length} activities · ${duration(total(d))}</span></button>`).join('');
  const d=state.days[day], used=total(d), available=d.end-d.start, free=available-used;
@@ -230,13 +230,13 @@ function validate(s){if(!s||!Array.isArray(s.days)||s.days.length!==7)throw Erro
 for(const id of ['new','addBottom','fit','start','end','undo','import','export','share','mobileAdd','mobileNow','mobileUndo'])$(id).disabled=true;
 $('timeline').innerHTML='<p class="empty" role="status">Loading your itinerary…</p>';
 document.addEventListener('orbit-ready',()=>{for(const id of ['new','addBottom','fit','start','end','import','export','share','mobileAdd','mobileNow'])$(id).disabled=false});
-(async()=>{try{const response=await fetch('trip.json',{cache:'no-cache'});if(!response.ok)throw Error();original=await response.json();for(const d of original.days){const cards=[];let cursor=d.start;for(const c of d.cards){if(c.originalStart>cursor)cards.push({id:'gap-'+c.id,title:'A little breathing room',category:'break',duration:c.originalStart-cursor,notes:'Unscheduled time from the original itinerary. Use it for a snack, rest, or getting to the next stop.',optional:false});cards.push(c);cursor=c.originalStart+c.duration}d.cards=cards}state=structuredClone(original);try{const selected=Number(localStorage.getItem('little-orbit-day'));if(Number.isInteger(selected)&&selected>=0&&selected<7)day=selected;const saved=localStorage.getItem('little-orbit-v1');if(saved){const parsed=JSON.parse(saved);validate(parsed);state=parsed;if(!location.hash&&addAirportMorning(state))persist()}}catch{notify('Saved trip could not be read. Original itinerary loaded.')}render();document.dispatchEvent(new Event('orbit-ready'))}catch{$('timeline').innerHTML='<div class="empty" role="alert"><p>We couldn’t load your itinerary. Check your connection, then try again. Your saved plan is still on this device.</p><button type="button" id="retryTrip">Try loading again</button></div>';$('retryTrip').onclick=()=>location.reload()}})();
+(async()=>{try{const response=await fetch('trip.json',{cache:'no-cache'});if(!response.ok)throw Error();original=await response.json();for(const d of original.days){const cards=[];let cursor=d.start;for(const c of d.cards){if(c.originalStart>cursor)cards.push({id:'gap-'+c.id,title:'A little breathing room',category:'break',duration:c.originalStart-cursor,notes:'Unscheduled time from the original itinerary. Use it for a snack, rest, or getting to the next stop.',optional:false});cards.push(c);cursor=c.originalStart+c.duration}d.cards=cards}state=structuredClone(original);try{const selected=Number(localStorage.getItem('little-orbit-copy-day'));if(Number.isInteger(selected)&&selected>=0&&selected<7)day=selected;const saved=localStorage.getItem('little-orbit-copy-v1');if(saved){const parsed=JSON.parse(saved);validate(parsed);state=parsed;if(!location.hash&&addAirportMorning(state))persist()}else{const seed=await fetch('seed-trip.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);if(seed){validate(seed);state=seed}}}catch{notify('Saved trip could not be read. Original itinerary loaded.')}render();document.dispatchEvent(new Event('orbit-ready'))}catch{$('timeline').innerHTML='<div class="empty" role="alert"><p>We couldn’t load your itinerary. Check your connection, then try again. Your saved plan is still on this device.</p><button type="button" id="retryTrip">Try loading again</button></div>';$('retryTrip').onclick=()=>location.reload()}})();
 
 // A newer bundled schedule (trip.json scheduleUpdate) is offered once per trip. Applying replaces only the listed days,
 // syncs to a shared trip like any edit, and can be undone.
 function scheduleUpdateBanner(){
  const box=$('scheduleUpdate'),u=original?.scheduleUpdate;let dismissed=false;
- try{dismissed=sessionStorage.getItem('little-orbit-update-dismissed')===String(u?.version)}catch{}
+ try{dismissed=sessionStorage.getItem('little-orbit-copy-update-dismissed')===String(u?.version)}catch{}
  if(!u||!state||(state.scheduleVersion||1)>=u.version||dismissed){box.hidden=true;return}
  box.hidden=false;box.innerHTML=`<p><strong>Your new schedule for ${esc(u.label)} is ready.</strong> Applying replaces those days with the updated plan${/room=/.test(location.hash)?' for everyone using this shared trip':''}. Other days stay as they are, and you can undo.</p><div class="schedule-update-actions"><button type="button" class="primary" id="applySchedule">Apply new schedule</button><button type="button" id="dismissSchedule">Not now</button></div>`;
  $('applySchedule').onclick=()=>{
@@ -245,7 +245,7 @@ function scheduleUpdateBanner(){
   if(first>=0&&day!==first){day=first;render()}
   notify(`Updated ${u.label} to your new schedule.`,{actions:[{label:'Undo',run:undoChange}]});
  };
- $('dismissSchedule').onclick=()=>{try{sessionStorage.setItem('little-orbit-update-dismissed',String(u.version))}catch{}box.hidden=true};
+ $('dismissSchedule').onclick=()=>{try{sessionStorage.setItem('little-orbit-copy-update-dismissed',String(u.version))}catch{}box.hidden=true};
 }
 function addAirportMorning(s){
  if(s.airportMorningAdded)return false;
@@ -323,10 +323,10 @@ function updateTripClock(now=Date.now()){
  document.querySelectorAll('.timeline-row.up-next').forEach(r=>r.classList.remove('up-next'));
  if(next){next.classList.add('up-next');next.querySelector('.activity-status').textContent='Up next'}
 }
-try{$('fadePast').checked=localStorage.getItem('little-orbit-fade')!=='off'}catch{}
+try{$('fadePast').checked=localStorage.getItem('little-orbit-copy-fade')!=='off'}catch{}
 function applyFadePreference(){document.body.classList.toggle('fade-past',$('fadePast').checked)}
 applyFadePreference();
-$('fadePast').onchange=()=>{applyFadePreference();try{localStorage.setItem('little-orbit-fade',$('fadePast').checked?'on':'off')}catch{}};
+$('fadePast').onchange=()=>{applyFadePreference();try{localStorage.setItem('little-orbit-copy-fade',$('fadePast').checked?'on':'off')}catch{}};
 setInterval(()=>updateTripClock(),15000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)updateTripClock()});
 
@@ -474,8 +474,8 @@ $('durationLess').onclick=()=>chooseDuration((Number($('duration').value)||0)-15
 $('driverView').onclick=()=>{$('driverView').href='driver.html'+location.hash};
 
 // The reorder tip shows until it is dismissed on this device.
-try{if(localStorage.getItem('little-orbit-tip-drag'))$('dragGuide').hidden=true}catch{}
-$('dragGuideClose').onclick=()=>{$('dragGuide').hidden=true;try{localStorage.setItem('little-orbit-tip-drag','1')}catch{}};
+try{if(localStorage.getItem('little-orbit-copy-tip-drag'))$('dragGuide').hidden=true}catch{}
+$('dragGuideClose').onclick=()=>{$('dragGuide').hidden=true;try{localStorage.setItem('little-orbit-copy-tip-drag','1')}catch{}};
 // Going offline is explained once, and coming back is confirmed; edits keep saving on this device either way.
 addEventListener('offline',()=>notify('You’re offline. Your changes are saved on this device and will sync when you reconnect.',{error:true}));
 addEventListener('online',()=>notify('Back online.'));

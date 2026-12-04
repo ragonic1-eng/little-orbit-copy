@@ -2,7 +2,7 @@
 // stops not yet on the map, and a suggested shorter order. Map data © OpenStreetMap contributors; routes by OSRM.
 (() => {
  const el=id=>document.getElementById(id),{escape}=PlaceCore;
- const GEO='little-orbit-geo',ROUTES='little-orbit-routes',MOVABLE=new Set(['kids','shopping']);
+ const GEO='little-orbit-copy-geo',ROUTES='little-orbit-copy-routes',MOVABLE=new Set(['kids','shopping']);
  const read=k=>{try{return JSON.parse(localStorage.getItem(k))||{}}catch{return {}}};
  const write=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
  const trim=(o,max)=>{const keys=Object.keys(o);for(const k of keys.slice(0,Math.max(0,keys.length-max)))delete o[k]};

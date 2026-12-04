@@ -2,7 +2,7 @@
 // for Orbit, chimes for good news and a low tone for problems. Quiet by default, switchable per device.
 // iPhones in silent mode mute these, which is intended.
 window.Sounds=(() => {
- const KEY='little-orbit-sound',VOLUME=.2;
+ const KEY='little-orbit-copy-sound',VOLUME=.2;
  let ctx=null,master=null,muted=false,pickedAt=0;
  try{muted=localStorage.getItem(KEY)==='off'}catch{}
  const played=[];// last sounds, for tests and debugging

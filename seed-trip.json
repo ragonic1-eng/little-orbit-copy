@@ -1,0 +1,1051 @@
+{
+ "days": [
+  {
+   "end": 1425,
+   "date": "2026-12-07",
+   "name": "Touchdown, Taiwan",
+   "cards": [
+    {
+     "id": "a43d0f50-fc5c-4b38-a650-bad58b146d5b",
+     "notes": "Final bag check and load the car.",
+     "title": "Home",
+     "category": "hotel",
+     "duration": 10
+    },
+    {
+     "id": "5e313254-4b7f-4caa-aced-e01f7d0e28b3",
+     "leg": true,
+     "mode": "drive",
+     "notes": "About 30–35 min from home via the PIE or ECP, plus loading the car and the kids. The travel row shows the live drive time.",
+     "title": "Drive to Changi Airport T3",
+     "category": "travel",
+     "duration": 45
+    },
+    {
+     "id": "55942f82-8ee7-4897-8d6b-9590187f4dc4",
+     "notes": "Unload bags, get a trolley and the stroller out.",
+     "place": {
+      "name": "Changi Airport Terminal 3",
+      "address": "65 Airport Boulevard, Singapore 819663",
+      "checked": "2026-10-28",
+      "description": "EVA Air departs from Terminal 3 (flight trackers; confirm on your booking)."
+     },
+     "title": "Changi Airport T3 · drop-off",
+     "category": "travel",
+     "duration": 10
+    },
+    {
+     "id": "f9d87826-368e-4bc7-b3da-bec000441e66",
+     "leg": true,
+     "mode": "walk",
+     "notes": "From the drop-off kerb to the EVA Air check-in row with bags and kids.",
+     "title": "Walk to T3 Departure Hall",
+     "category": "travel",
+     "duration": 15
+    },
+    {
+     "id": "airport-play-checkin",
+     "notes": "",
+     "place": {
+      "id": "osm-way-173010413",
+      "lat": 1.3545752,
+      "lon": 103.9854051,
+      "name": "Changi Airport Terminal 3",
+      "nameZh": "樟宜机场3号航站楼",
+      "source": "https://www.openstreetmap.org/way/173010413",
+      "address": "Changi Airport Terminal 3, 65, T1 Boulevard, 樟宜, East Region, Singapore, 819663, Singapore",
+      "checked": "2026-10-26",
+      "bookingUrl": "",
+      "bookingNote": "Booking requirement not confirmed. Use the venue website or ticket search to check.",
+      "description": "A mapped mall in Singapore. Check the entrance and opening details before visiting.",
+      "bookingLabel": "Venue website · check booking",
+      "bookingNoteZh": "是否需購票或預約尚未確認，請查閱場地網站或搜尋官方票券。",
+      "descriptionZh": "地圖收錄地點；請確認地址、入口及營業資訊。"
+     },
+     "title": "Airport check-in & playtime with the kids",
+     "category": "kids",
+     "duration": 120,
+     "optional": false,
+     "estimated": false,
+     "driverNotes": "",
+     "driverTitle": "",
+     "originalStart": 790
+    },
+    {
+     "id": "activity-1-0",
+     "leg": true,
+     "mode": "flight",
+     "notes": "✈️ Flight to Taiwan: EVA Air BR 216 (SIN ➔ TPE). (Parent Note: Give the 2yo a pacifier or snack at 07:45 PM during the descent to help pop ears from cabin pressure drops).",
+     "title": "EVA Air BR 216 · Singapore → Taipei",
+     "category": "travel",
+     "duration": 270,
+     "optional": false,
+     "estimated": false,
+     "originalStart": 945
+    },
+    {
+     "id": "activity-1-1",
+     "notes": "🛂 Airport Arrival: Clear immigration, collect 5 sets of bags, and gate-collect your double stroller.",
+     "title": "Taiwan · airport arrival",
+     "category": "travel",
+     "duration": 60,
+     "optional": false,
+     "estimated": false,
+     "driverNotes": "",
+     "driverTitle": "",
+     "originalStart": 1215
+    },
+    {
+     "id": "activity-1-2",
+     "notes": "🚗 Meet Driver: Load into your private 9-seater van and depart Taoyuan International Airport.",
+     "title": "Meet your private driver",
+     "category": "travel",
+     "duration": 30,
+     "optional": false,
+     "estimated": false,
+     "originalStart": 1275
+    },
+    {
+     "id": "fed07e4c-b582-4327-a35e-44002564c5ee",
+     "leg": true,
+     "mode": "drive",
+     "notes": "From Taoyuan Airport Terminal 2 towards Chao Motels, stopping for bentos on the way.",
+     "title": "Drive to a Taoyuan 7-Eleven / FamilyMart",
+     "category": "travel",
+     "duration": 25
+    },
+    {
+     "id": "activity-1-3",
+     "notes": "🍽️ Dinner Stop: Quick stop at a spacious Taoyuan 7-Eleven or FamilyMart. Grab hot microwaveable bento boxes (Japanese beef bowls/chicken rice) and bedtime milk for the kids.",
+     "title": "Bento boxes & bedtime milk",
+     "category": "food",
+     "duration": 15,
+     "optional": false,
+     "estimated": false,
+     "originalStart": 1305
+    },
+    {
+     "id": "325b6527-6cde-40cc-8fc3-79dc03074f0e",
+     "leg": true,
+     "mode": "drive",
+     "notes": "Short hop from the convenience store to the hotel.",
+     "title": "Drive to Chao Motels",
+     "category": "travel",
+     "duration": 10
+    },
+    {
+     "id": "gap-activity-1-4",
+     "notes": "Unscheduled time from the original itinerary. Use it for a snack, rest, or getting to the next stop.",
+     "title": "A little breathing room",
+     "category": "break",
+     "duration": 5,
+     "optional": false
+    },
+    {
+     "id": "activity-1-4",
+     "notes": "🏨 Hotel Check-In: Check into Chao Motels (潮旅館) in Taoyuan. Eat comfortably in your suite and rest.",
+     "title": "Chao Motels · check-in",
+     "category": "hotel",
+     "duration": 90,
+     "optional": false,
+     "estimated": true,
+     "originalStart": 1335
+    }
+   ],
+   "start": 750,
+   "region": "Singapore → Taoyuan"
+  },
+  {
+   "end": 1320,
+   "date": "2026-12-08",
+   "name": "Strawberries, swans & the mountains",
+   "cards": [
+    {
+     "id": "v2-8-depart",
+     "notes": "Drive to the strawberry farm in Dahu, Miaoli.",
+     "title": "Depart 潮旅館 (Taoyuan) → Dahu",
+     "category": "travel",
+     "duration": 90,
+     "optional": false,
+     "driverNotes": "開車前往苗栗大湖的草莓園。",
+     "driverTitle": "從桃園潮旅館出發，前往苗栗大湖",
+     "originalStart": 555
+    },
+    {
+     "id": "v2-8-strawberry",
+     "notes": "Single lunch stop.\n• Snip fresh strawberries at waist/eye level on clean, elevated racks.\n• Sit down for lunch, strawberry waffles and drinks at the café.",
+     "place": {
+      "id": "google-ChIJ9cCoOJIBaTQRkogoZ-_JZtU",
+      "lat": 24.3877196,
+      "lon": 120.86314150000001,
+      "name": "紅色琉璃瓦草莓園 & SUHU Café",
+      "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLdj3bW3HZM3hyPxOpfXTWAz5g0-PDQv2PsTW0mZcBW7ckF7CQj_JoUvcGV-kqgCLvt_UiUOCuivckKBvi2kLEbRJapNcwlPzTn0dNd_LNaqiJrblAC_XDZuQwo7-a17xNt--mRP=s4800-w640",
+      "rating": 4.7,
+      "source": "https://maps.google.com/?cid=15377200007768213650&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+      "address": "96之6號, No. 96-6, Yihe Village, Dahu Township, Miaoli County, 364",
+      "checked": "2026-10-27",
+      "website": "https://lin.ee/5pNyR3W",
+      "googleId": "ChIJ9cCoOJIBaTQRkogoZ-_JZtU",
+      "addressZh": "364苗栗縣大湖鄉義和村96-6號96之6號",
+      "googleUrl": "https://maps.google.com/?cid=15377200007768213650&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+      "bookingNote": "Booking requirement not confirmed yet.",
+      "photoCredit": "紅色琉璃瓦草莓園 & SUHU Café",
+      "ratingCount": 1884
+     },
+     "title": "紅色琉璃瓦草莓園 & SUHU Café (Dahu) · strawberries & lunch",
+     "category": "kids",
+     "duration": 45,
+     "optional": false,
+     "driverNotes": "採草莓並在咖啡廳用午餐",
+     "driverTitle": "紅色琉璃瓦草莓園 & SUHU Café（大湖）",
+     "originalStart": 645
+    },
+    {
+     "id": "af5da313-98ef-44dc-a3a8-839e3e52f205",
+     "leg": true,
+     "notes": "About 15 min by car (9.1 km), plus 10 min for parking and getting the kids in and out. Added automatically.",
+     "title": "Drive to Drive to Schokolake Country House",
+     "category": "travel",
+     "duration": 25
+    },
+    {
+     "id": "014e2502-2dac-47a8-9a79-663c797d5b67",
+     "leg": true,
+     "mode": "drive",
+     "notes": "",
+     "title": "Drive to Schokolake Country House",
+     "category": "kids",
+     "duration": 15,
+     "optional": false,
+     "driverNotes": "",
+     "driverTitle": ""
+    },
+    {
+     "id": "v2-8-schokolake",
+     "notes": "Feed swans and ducks by the pond (pellet dispensers on site), walk the gardens, and pick up chocolate treats.",
+     "place": {
+      "id": "schokolake",
+      "name": "Schokolake · Dahu farm",
+      "nameZh": "巧克力雲莊・大湖園區",
+      "source": "https://keid.nat.gov.tw/creativelife/summertrip/ct?id=5",
+      "address": "苗栗縣大湖鄉富興村水尾坪49-2號",
+      "checked": "2026-10-26",
+      "bookingUrl": "https://www.schokolake.com.tw/discover",
+      "bookingNote": "Confirm DIY sessions and reservation requirements with the venue.",
+      "description": "A chocolate-themed farm with DIY experiences, dining and accommodation.",
+      "bookingLabel": "Visit & reservation information",
+      "bookingNoteZh": "請向園方確認手作場次及預約方式。",
+      "descriptionZh": "結合巧克力手作、餐飲及住宿的休閒農場。"
+     },
+     "title": "Schokolake Country House (Dahu)",
+     "category": "kids",
+     "duration": 60,
+     "optional": false,
+     "driverNotes": "在池塘邊餵天鵝和鴨子（現場有飼料機），逛花園，買巧克力。",
+     "driverTitle": "巧克力雲莊（大湖）",
+     "originalStart": 795
+    },
+    {
+     "id": "v2-8-to-puli",
+     "notes": "Freeway 3 → Freeway 6 directly into Puli.",
+     "title": "Drive Dahu → Puli (~1 h)",
+     "category": "travel",
+     "duration": 110,
+     "optional": false,
+     "driverNotes": "走國道3號轉國道6號，直接到埔里。",
+     "driverTitle": "大湖 → 埔里（國道3號轉國道6號，約1小時）",
+     "originalStart": 855
+    },
+    {
+     "id": "v2-8-brewery",
+     "notes": "For adults: sample and pick up Jing Oak barrel-aged plum liqueur or Sun Moon Lake black tea plum wine.\nFor kids: non-alcoholic Shaoxing brown sugar ice pops and sweet plum vinegar slushies at the courtyard plaza.",
+     "place": {
+      "id": "google-ChIJKQZkZqHZaDQRUDSmknP5MQ4",
+      "lat": 23.968044,
+      "lon": 120.960685,
+      "name": "Puli Winery",
+      "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcJns6cfH4i4jxi21gwXNd2oXe2q3ZwZec7IKOdnzt1IdUMKdbpu3SVoI1lKsT0hVT1qCSpc2x99oIyf57_3h0lTQnUes2AlUJ2u0AhD7yIHJitt3PFPy07JyMNaxyE=s4800-w640",
+      "nameZh": "埔里酒廠",
+      "rating": 3.9,
+      "source": "https://maps.google.com/?cid=1022872865166734416&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+      "address": "Puli Township, Nantou County, Taiwan 545",
+      "checked": "2026-10-27",
+      "googleId": "ChIJKQZkZqHZaDQRUDSmknP5MQ4",
+      "addressZh": "545台灣南投縣埔里鎮",
+      "googleUrl": "https://maps.google.com/?cid=1022872865166734416&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+      "bookingNote": "Booking requirement not confirmed yet.",
+      "photoCredit": "ifans 3C",
+      "ratingCount": 122
+     },
+     "title": "Puli Brewery (埔里酒廠)",
+     "category": "shopping",
+     "duration": 35,
+     "optional": false,
+     "driverNotes": "大人：試飲並購買梅酒或日月潭紅茶梅酒。小孩：中庭廣場的黑糖冰棒、梅子醋冰沙（無酒精）。",
+     "driverTitle": "埔里酒廠",
+     "originalStart": 915
+    },
+    {
+     "id": "97efe65f-bbd1-43e9-a865-fa5bea0af576",
+     "leg": true,
+     "notes": "About 4 min by car (2.3 km), plus 10 min for parking and getting the kids in and out. Added automatically.",
+     "title": "Drive to 18度C第一停車場",
+     "category": "travel",
+     "duration": 15
+    },
+    {
+     "id": "v2-8-bakery",
+     "notes": "3 minutes down the road: grab a fresh loaf of Japanese raw milk bread for car snacks and hotel backup.",
+     "place": {
+      "id": "google-ChIJDf2-MJDZaDQR0WaOnMIHbgI",
+      "lat": 23.9568613,
+      "lon": 120.97516049999999,
+      "name": "18度C第一停車場",
+      "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLc1dEgQHLS_9Kyj0x3_EMb8k-wg4Bnkgcf9_e6KfbFROBAOaK_a3fFkld6VesOMCSp0oCfTjJAEqgF2hIfTzHxmg430lX5axMIjrxqPSpD5Ga49m3pNd7tW6aUsid2s16ypxz_E=s4800-w640",
+      "rating": 4.5,
+      "source": "https://maps.google.com/?cid=175085967945656017&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+      "address": "Heping E Rd, Puli Township, Nantou County, 545",
+      "checked": "2026-10-27",
+      "googleId": "ChIJDf2-MJDZaDQR0WaOnMIHbgI",
+      "addressZh": "545南投縣埔里鎮和平東路",
+      "googleUrl": "https://maps.google.com/?cid=175085967945656017&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+      "bookingNote": "Booking requirement not confirmed yet.",
+      "photoCredit": "李建興",
+      "ratingCount": 151,
+      "openingHours": "Monday: Open 24 hours\nTuesday: Open 24 hours\nWednesday: Open 24 hours\nThursday: Open 24 hours\nFriday: Open 24 hours\nSaturday: Open 24 hours\nSunday: Open 24 hours"
+     },
+     "title": "Feeling 18 Bakery (18度C 生吐司)",
+     "category": "food",
+     "duration": 30,
+     "optional": false,
+     "driverNotes": "在附近（約3分鐘），買日式生吐司當車上點心。",
+     "driverTitle": "18度C 生吐司（埔里）",
+     "originalStart": 950
+    },
+    {
+     "id": "v2-8-to-cingjing",
+     "notes": "Scenic climb up Highway 14A.",
+     "title": "Drive up to Cingjing (Highway 14A, ~50 min)",
+     "category": "travel",
+     "duration": 80,
+     "optional": false,
+     "driverNotes": "沿台14甲線上山。",
+     "driverTitle": "埔里 → 清境（台14甲線，約50分鐘）",
+     "originalStart": 980
+    },
+    {
+     "id": "v2-8-checkin",
+     "notes": "Check in comfortably in daylight.",
+     "title": "Check in · 清境豪斯登堡 (Huis Ten Bosch)",
+     "category": "hotel",
+     "duration": 65,
+     "optional": false,
+     "driverNotes": "趁天亮前入住。",
+     "driverTitle": "清境豪斯登堡 入住",
+     "originalStart": 1030
+    },
+    {
+     "id": "v2-8-hotpot",
+     "notes": "Cozy hot pot dinner down the road.",
+     "title": "Hot pot dinner · 春大地火鍋城",
+     "category": "food",
+     "duration": 90,
+     "optional": false,
+     "driverNotes": "在附近吃火鍋晚餐。",
+     "driverTitle": "春大地火鍋城 晚餐",
+     "originalStart": 1095
+    }
+   ],
+   "start": 555,
+   "region": "Taoyuan → Dahu → Puli → Cingjing"
+  },
+  {
+   "end": 1320,
+   "date": "2026-12-09",
+   "name": "Sheep, horses & Lu Mama",
+   "cards": [
+    {
+     "id": "v2-9-breakfast",
+     "notes": "",
+     "title": "Leisurely breakfast at the hotel",
+     "category": "food",
+     "duration": 45,
+     "optional": false,
+     "driverTitle": "清境豪斯登堡 早餐",
+     "originalStart": 495
+    },
+    {
+     "id": "v2-9-farm",
+     "notes": "Enter from the North Gate; stroller downhill walk; feed the free-roaming sheep.",
+     "place": {
+      "id": "qingjing",
+      "name": "Qingjing Farm · Green Green Grasslands",
+      "nameZh": "清境農場・青青草原",
+      "source": "https://www.qingjing-farm.com.tw/grassland/index.php?index_id=24",
+      "address": "南投縣仁愛鄉仁和路170號",
+      "checked": "2026-10-26",
+      "bookingUrl": "https://qingjing.welcometw.com/store/info/ka3J?lang=zh_TW",
+      "bookingNote": "Admission ticket; choose the correct weekday or holiday ticket.",
+      "description": "Mountain grasslands with sheep and panoramic views.",
+      "bookingLabel": "Tickets",
+      "bookingNoteZh": "需購票，請確認平日或假日票種。",
+      "descriptionZh": "可欣賞綿羊及山景的高山草原。"
+     },
+     "title": "Qingjing Farm · Green Green Grasslands",
+     "category": "kids",
+     "duration": 90,
+     "optional": false,
+     "driverNotes": "從北門入園，推嬰兒車往下坡走",
+     "driverTitle": "清境農場 青青草原",
+     "originalStart": 540
+    },
+    {
+     "id": "26d77d09-b121-496a-9696-df181aef5b05",
+     "notes": "About 1 min by car (1.0 km) from Qingjing Farm · Green Green Grasslands, plus time for parking and getting everyone ready. Added from the travel check.",
+     "title": "Drive to Guan Shan Pastoral",
+     "category": "travel",
+     "duration": 15
+    },
+    {
+     "id": "v2-9-horse",
+     "notes": "Catch the 10:45 daily equestrian acrobatic horse show.",
+     "place": {
+      "id": "google-ChIJNV0NnAfCaDQRz84FENP2B9k",
+      "lat": 24.05474,
+      "lon": 121.16215,
+      "name": "Guan Shan Pastoral",
+      "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLeki8eYgCGCnDAd8AXKzDqTLtbxJzkEZ9DpkajTDBumdp_R6M3WCxGB7nC1RknjBTG0Arr5ktECEy7UNmBSpjS-_waVvLXEYvvFa2qnfk4m7paMFn7h5aDZM6gHH0TdWFHtjfTxvw=s4800-w640",
+      "nameZh": "觀山牧區",
+      "rating": 4.1,
+      "source": "https://maps.google.com/?cid=15638739617434685135&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+      "address": "Ren’ai Township, Nantou County, Taiwan 546",
+      "checked": "2026-10-27",
+      "googleId": "ChIJNV0NnAfCaDQRz84FENP2B9k",
+      "addressZh": "546台灣南投縣仁愛鄉",
+      "googleUrl": "https://maps.google.com/?cid=15638739617434685135&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+      "bookingNote": "Booking requirement not confirmed yet.",
+      "photoCredit": "小玉兒趴趴走",
+      "ratingCount": 16
+     },
+     "title": "Guanshan Pasture (觀山牧區) · horse show",
+     "category": "kids",
+     "duration": 60,
+     "optional": false,
+     "driverNotes": "觀看每天10:45的馬術表演。",
+     "driverTitle": "觀山牧區（10:45 馬術秀）",
+     "originalStart": 630
+    },
+    {
+     "id": "336797e1-5b2a-4067-9f44-b7fb44031c39",
+     "notes": "About 1 min by car (0.7 km) from Guan Shan Pastoral, plus time for parking and getting everyone ready. Added from the travel check.",
+     "title": "Drive to Qingjing Skywalk (清境高空觀景步道)",
+     "category": "travel",
+     "duration": 35
+    },
+    {
+     "id": "v2-9-skywalk",
+     "notes": "Elevated, barrier-protected mountain boardwalk; stroll down smoothly.",
+     "place": {
+      "id": "skywalk",
+      "name": "Qingjing Skywalk",
+      "nameZh": "清境高空觀景步道",
+      "source": "https://travel.nantou.gov.tw/attractions/清境高空觀景步道/",
+      "address": "南投縣仁愛鄉仁和路186-3號",
+      "checked": "2026-10-26",
+      "bookingUrl": "https://saao.nantou.gov.tw/spots-detail1.htm",
+      "bookingNote": "Check admission and the chosen entrance before visiting.",
+      "description": "An elevated mountain-view walkway. Agree on the entrance and pickup point with your driver.",
+      "bookingLabel": "Admission information",
+      "bookingNoteZh": "請先確認門票及入場入口。",
+      "descriptionZh": "高山觀景步道；請與司機約定入口及接送位置。"
+     },
+     "title": "Qingjing Skywalk (清境高空觀景步道)",
+     "category": "kids",
+     "duration": 60,
+     "optional": false,
+     "driverNotes": "有護欄的高空步道，慢慢往下走。",
+     "driverTitle": "清境高空觀景步道",
+     "originalStart": 690
+    },
+    {
+     "id": "5f3d593b-9ece-4dc3-8bb6-9835249b0f91",
+     "leg": true,
+     "notes": "About 11 min by car (3.7 km), plus 10 min for parking and getting the kids in and out. Added automatically.",
+     "title": "Drive to 伊拿谷景觀餐廳",
+     "category": "travel",
+     "duration": 25
+    },
+    {
+     "id": "v2-9-inako",
+     "notes": "Signature crispy kiln-roasted chicken, sweet highland cabbage, scenic valley view.",
+     "title": "Lunch · Inako Valley View Restaurant (伊拿谷景觀餐廳)",
+     "category": "food",
+     "duration": 105,
+     "optional": false,
+     "driverNotes": "招牌窯烤雞、高山高麗菜，可欣賞山谷景色。",
+     "driverTitle": "伊拿谷景觀餐廳 午餐",
+     "originalStart": 750
+    },
+    {
+     "id": "v2-9-rest",
+     "notes": "Let the 2-year-old nap and everyone warm up.",
+     "title": "Hotel rest · back to Huis Ten Bosch",
+     "category": "hotel",
+     "duration": 75,
+     "optional": false,
+     "driverNotes": "讓兩歲孩子午睡、大家休息取暖。",
+     "driverTitle": "回清境豪斯登堡休息",
+     "originalStart": 855
+    },
+    {
+     "id": "gap-v2-9-swiss",
+     "notes": "Unscheduled time from the original itinerary. Use it for a snack, rest, or getting to the next stop.",
+     "title": "A little breathing room",
+     "category": "break",
+     "duration": 30,
+     "optional": false
+    },
+    {
+     "id": "v2-9-swiss",
+     "notes": "Lakeside garden stroll, cardboard exhibits, and the cardboard mini train ride for the kids.",
+     "place": {
+      "id": "swiss",
+      "name": "Cingjing Swiss Garden",
+      "nameZh": "清境小瑞士花園",
+      "source": "https://ntbus.welcometw.com/store/info/PERV?lang=zh_TW",
+      "address": "南投縣仁愛鄉定遠新村28號",
+      "checked": "2026-10-26",
+      "bookingUrl": "https://www.qingjing-farm.com.tw/spot/ins.php?index_id=25&index_m_id=17",
+      "bookingNote": "Admission ticket; check the current visit information.",
+      "description": "A landscaped garden in the Cingjing mountains with seasonal planting and photo spots.",
+      "bookingLabel": "Admission information",
+      "bookingNoteZh": "需購買入園門票，請確認最新入園資訊。",
+      "descriptionZh": "清境山區的景觀花園，有四季植栽及拍照景點。"
+     },
+     "title": "Small Swiss Garden & Carton King Creative Park",
+     "category": "kids",
+     "duration": 105,
+     "optional": false,
+     "driverNotes": "湖畔花園散步、紙箱展覽，小朋友坐紙箱小火車。",
+     "driverTitle": "清境小瑞士花園 & 紙箱王創意園區",
+     "originalStart": 960
+    },
+    {
+     "id": "504dfd1b-3f24-475c-a57b-77dd71e8aaab",
+     "leg": true,
+     "notes": "About 7 min by car (4.2 km), plus 10 min for parking and getting the kids in and out. Added automatically.",
+     "title": "Drive to 魯媽媽雲南擺夷料理",
+     "category": "travel",
+     "duration": 20
+    },
+    {
+     "id": "v2-9-lumama",
+     "notes": "Pork mince cabbage wraps, mountain angelica pork rib soup, Yunnan mountain omelette. Reserve ahead — tables fill fast.",
+     "title": "Dinner · Lu Mama Yunnan Restaurant (魯媽媽雲南擺夷料理)",
+     "branches": [
+      {
+       "id": "v2-b-lumama",
+       "url": "",
+       "done": false,
+       "type": "booking",
+       "notes": "Tables fill fast.",
+       "title": "Reserve a table at Lu Mama"
+      }
+     ],
+     "category": "food",
+     "duration": 90,
+     "optional": false,
+     "driverNotes": "需事先訂位",
+     "driverTitle": "魯媽媽雲南擺夷料理 晚餐",
+     "originalStart": 1065
+    },
+    {
+     "id": "v2-9-evening",
+     "notes": "",
+     "title": "Back to the hotel for a restful evening",
+     "category": "hotel",
+     "duration": 45,
+     "optional": false,
+     "driverTitle": "回清境豪斯登堡",
+     "originalStart": 1155
+    }
+   ],
+   "start": 495,
+   "region": "Cingjing"
+  },
+  {
+   "end": 1320,
+   "date": "2026-12-10",
+   "name": "Ducklings, kumquats & roast chicken",
+   "cards": [
+    {
+     "id": "v2-10-breakfast",
+     "notes": "Breakfast delivered to your room.",
+     "title": "Breakfast in the room · 清境豪斯登堡",
+     "category": "food",
+     "duration": 45,
+     "optional": false,
+     "driverNotes": "早餐送到房間。",
+     "driverTitle": "清境豪斯登堡 早餐",
+     "originalStart": 510
+    },
+    {
+     "id": "v2-10-depart",
+     "notes": "Descent via Provincial Highway 14.",
+     "title": "Depart Cingjing → Guanxi Service Area",
+     "category": "travel",
+     "duration": 90,
+     "optional": false,
+     "driverNotes": "沿台14線下山。",
+     "driverTitle": "從清境出發（台14線下山）→ 關西服務區",
+     "originalStart": 555
+    },
+    {
+     "id": "v2-10-guanxi",
+     "notes": "Quick 20-minute stop: Hakka-themed displays, toddler-friendly restrooms and outdoor green space.",
+     "title": "Pit stop · Guanxi Service Area (關西服務區)",
+     "category": "travel",
+     "duration": 20,
+     "optional": false,
+     "driverNotes": "休息約20分鐘：客家主題展示、親子廁所和戶外草地。",
+     "driverTitle": "關西服務區 休息20分鐘",
+     "originalStart": 645
+    },
+    {
+     "id": "v2-10-to-sanxia",
+     "notes": "",
+     "title": "Drive to Sanxia",
+     "category": "travel",
+     "duration": 50,
+     "optional": false,
+     "driverTitle": "關西服務區 → 三峽老街",
+     "originalStart": 665
+    },
+    {
+     "id": "v2-10-sanxia",
+     "notes": "Classic Taiwanese lunch (noodles, minced pork rice), then freshly baked golden croissant buns (jin niu jiao) for the road.",
+     "title": "Lunch · Sanxia Old Street (三峽老街)",
+     "category": "food",
+     "duration": 95,
+     "optional": false,
+     "driverNotes": "台灣小吃午餐（麵、滷肉飯），再買金牛角麵包路上吃。",
+     "driverTitle": "三峽老街 午餐",
+     "originalStart": 715
+    },
+    {
+     "id": "v2-10-to-yilan",
+     "notes": "Freeway 3 → National Freeway 5 through the Hsuehshan Tunnel.",
+     "title": "Drive to Yilan (Hsuehshan Tunnel, ~50 min)",
+     "category": "travel",
+     "duration": 60,
+     "optional": false,
+     "driverNotes": "走國道3號轉國道5號，經雪山隧道到宜蘭。",
+     "driverTitle": "三峽 → 宜蘭（國道3號轉國道5號雪山隧道）",
+     "originalStart": 810
+    },
+    {
+     "id": "v2-10-duck",
+     "notes": "Gently hold fluffy day-old ducklings, feed ducks at the pond, and enjoy duck-egg waffles.",
+     "title": "Jia Niao Duck Farm (甲鳥園) · Jiaoxi",
+     "category": "kids",
+     "duration": 60,
+     "optional": false,
+     "driverNotes": "抱小鴨、在池塘餵鴨，吃鴨蛋鬆餅。",
+     "driverTitle": "甲鳥園（礁溪）",
+     "originalStart": 870
+    },
+    {
+     "id": "v2-10-kumquat",
+     "notes": "8 minutes down the road in north Yilan City. The 6-year-old makes 15-minute candied kumquat jars; photos at the two-storey fairytale table and chairs; citrus teas.",
+     "title": "Agrioz Cafe · 橘之鄉蜜餞形象館",
+     "category": "shopping",
+     "duration": 75,
+     "optional": false,
+     "driverNotes": "位於宜蘭市北邊，約8分鐘車程。六歲孩子做金桔蜜餞DIY（約15分鐘），拍照、喝柑橘茶。",
+     "driverTitle": "橘之鄉蜜餞形象館",
+     "originalStart": 930
+    },
+    {
+     "id": "v2-10-wengyao",
+     "notes": "Crisp-skin wood-fired roast chicken, fresh mountain greens and mild bamboo shoot soup.",
+     "title": "Dinner · Weng Yao Chicken Jiaoxi (甕窯雞 礁溪總店)",
+     "category": "food",
+     "duration": 75,
+     "optional": false,
+     "driverNotes": "窯烤雞、山蔬、竹筍湯。",
+     "driverTitle": "甕窯雞 礁溪總店 晚餐",
+     "originalStart": 1005
+    },
+    {
+     "id": "v2-10-to-luodong",
+     "notes": "",
+     "title": "Drive south to Luodong (~20 min)",
+     "category": "travel",
+     "duration": 25,
+     "optional": false,
+     "driverTitle": "礁溪 → 羅東",
+     "originalStart": 1080
+    },
+    {
+     "id": "v2-10-homestay",
+     "notes": "Unpack, unwind, and let the kids discover their private in-room slide and ball pit.",
+     "title": "Check in · Have Fun Kids Homestay (玩聚親子旅宿)",
+     "category": "hotel",
+     "duration": 35,
+     "optional": false,
+     "driverNotes": "入住，房間內有溜滑梯和球池。",
+     "driverTitle": "玩聚親子旅宿 入住",
+     "originalStart": 1105
+    },
+    {
+     "id": "v2-10-evening",
+     "notes": "Default: cozy evening in; the toddler gets an early bedtime and the 6-year-old plays safely in the room.\nOptional: if everyone has energy, a 12-minute stroll (or 3-minute drive) to Luodong Night Market for fruit skewers, dragon fruit juice or an egg pancake.",
+     "title": "Evening at the homestay",
+     "category": "hotel",
+     "duration": 90,
+     "optional": false,
+     "driverNotes": "預設在民宿休息，兩歲孩子早點睡。可選：若大家還有體力，步行約12分鐘（或開車3分鐘）到羅東夜市。",
+     "driverTitle": "玩聚親子旅宿 休息（可選：羅東夜市）",
+     "originalStart": 1140
+    }
+   ],
+   "start": 510,
+   "region": "Cingjing → Sanxia → Jiaoxi → Luodong"
+  },
+  {
+   "end": 1320,
+   "date": "2026-12-11",
+   "name": "Capybaras, goats & night market",
+   "cards": [
+    {
+     "id": "v2-11-breakfast",
+     "notes": "Breakfast delivered directly to your room.",
+     "title": "Breakfast in the room · Have Fun Homestay",
+     "category": "food",
+     "duration": 95,
+     "optional": false,
+     "driverNotes": "早餐送到房間。",
+     "driverTitle": "玩聚親子旅宿 早餐",
+     "originalStart": 420
+    },
+    {
+     "id": "v2-11-to-sanxing",
+     "notes": "",
+     "title": "Drive west to Sanxing (~20 min)",
+     "category": "travel",
+     "duration": 25,
+     "optional": false,
+     "driverTitle": "羅東 → 三星",
+     "originalStart": 515
+    },
+    {
+     "id": "v2-11-zhangmei",
+     "notes": "Gates open: feed calm capybaras, dwarf deer and fluffy sheep in peaceful Japanese garden courtyards. Complimentary scallion pancakes at the exit.",
+     "place": {
+      "id": "zhang-mei",
+      "name": "Zhang Mei Ama’s Farm",
+      "nameZh": "張美阿嬤農場",
+      "source": "https://zhangmeifarm.com.tw/",
+      "address": "宜蘭縣三星鄉行健溪一路二段161號",
+      "checked": "2026-10-26",
+      "bookingUrl": "https://zhangmeifarm.com.tw/服務項目",
+      "bookingNote": "Check the admission or DIY package for your visit.",
+      "description": "A family farm offering rural experiences and DIY activities. Confirm the exact farm entrance before travel.",
+      "bookingLabel": "Admission information",
+      "bookingNoteZh": "請確認入園或手作套裝方案。",
+      "descriptionZh": "提供農村及手作體驗；出發前請確認農場入口。"
+     },
+     "title": "Zhang Mei Ama’s Farm (張美阿嬤農場)",
+     "category": "kids",
+     "duration": 120,
+     "optional": false,
+     "driverNotes": "餵水豚、小鹿和綿羊，出口有免費蔥油餅。",
+     "driverTitle": "張美阿嬤農場",
+     "originalStart": 540
+    },
+    {
+     "id": "v2-11-to-lunch",
+     "notes": "",
+     "title": "Drive to lunch (~10 min)",
+     "category": "travel",
+     "duration": 15,
+     "optional": false,
+     "driverTitle": "前往三崙餐廳",
+     "originalStart": 660
+    },
+    {
+     "id": "v2-11-sanlun",
+     "notes": "Relaxed, air-conditioned sit-down meal with family-friendly set plates, waffles and drinks.",
+     "title": "Lunch · Sān Lùn Restaurant (三崙)",
+     "category": "food",
+     "duration": 90,
+     "optional": false,
+     "driverNotes": "有冷氣的餐廳，親子套餐、鬆餅和飲料。",
+     "driverTitle": "三崙 午餐",
+     "originalStart": 675
+    },
+    {
+     "id": "v2-11-to-dongshan",
+     "notes": "",
+     "title": "Drive east to Dongshan (~10 min)",
+     "category": "travel",
+     "duration": 15,
+     "optional": false,
+     "driverTitle": "前往冬山",
+     "originalStart": 765
+    },
+    {
+     "id": "v2-11-goat",
+     "notes": "The toddler highlight: bottle-feed piglets and kid goats, feed carrots to bunnies and guinea pigs, and enjoy goat-milk ice cream.",
+     "title": "E-Long Goat Farm (宜農牧場)",
+     "category": "kids",
+     "duration": 90,
+     "optional": false,
+     "driverNotes": "餵小豬和小羊喝奶、餵兔子和天竺鼠紅蘿蔔，吃羊奶冰淇淋。",
+     "driverTitle": "宜農牧場（冬山）",
+     "originalStart": 780
+    },
+    {
+     "id": "v2-11-to-suao",
+     "notes": "",
+     "title": "Drive south to Su’ao (~15 min)",
+     "category": "travel",
+     "duration": 35,
+     "optional": false,
+     "driverTitle": "冬山 → 蘇澳",
+     "originalStart": 870
+    },
+    {
+     "id": "v2-11-taxi",
+     "notes": "Indoor fun: electric bumper cars, classic pedal cars, and fold souvenir 3D paper taxi tickets.",
+     "title": "Taxi Museum (計程車博物館) · Su’ao",
+     "category": "kids",
+     "duration": 75,
+     "optional": false,
+     "driverNotes": "室內：電動碰碰車、古董踏板車、紙模型計程車票。",
+     "driverTitle": "計程車博物館（蘇澳）",
+     "originalStart": 885
+    },
+    {
+     "id": "v2-11-back",
+     "notes": "",
+     "title": "Drive back to Luodong (~15 min)",
+     "category": "travel",
+     "duration": 15,
+     "optional": false,
+     "driverTitle": "蘇澳 → 羅東",
+     "originalStart": 960
+    },
+    {
+     "id": "v2-11-nap",
+     "notes": "1.5 hours of calm recovery: the 2-year-old naps, the 6-year-old plays on the slides, parents recharge.",
+     "title": "Homestay downtime & nap",
+     "category": "hotel",
+     "duration": 90,
+     "optional": false,
+     "driverNotes": "休息約1.5小時：兩歲孩子午睡，大人休息。",
+     "driverTitle": "玩聚親子旅宿 休息",
+     "originalStart": 975
+    },
+    {
+     "id": "v2-11-nightmarket",
+     "notes": "Arriving at 17:45 beats the dense 19:30 weekend crowds, keeping walkways clear for strollers.\nTop picks: Sanxing scallion pork skewers, flaky scallion pancakes, steam-fried buns, sweet-potato balls, fresh watermelon juice.\nTip: eat along the open Zhongshan Park perimeter, or take food back to the homestay.",
+     "title": "Dinner · Luodong Night Market (羅東夜市)",
+     "category": "food",
+     "duration": 105,
+     "optional": false,
+     "driverNotes": "17:45到達可避開19:30的人潮，推嬰兒車比較方便。可在中山公園周邊吃，或外帶回民宿。",
+     "driverTitle": "羅東夜市 晚餐",
+     "originalStart": 1065
+    }
+   ],
+   "start": 420,
+   "region": "Luodong · Sanxing · Dongshan · Su’ao"
+  },
+  {
+   "end": 1320,
+   "date": "2026-12-12",
+   "name": "Boutiques, wooden toys & Shilin",
+   "cards": [
+    {
+     "id": "v2-12-depart",
+     "notes": "Leave early to beat the midday Hsuehshan Tunnel jams.",
+     "title": "Drive Luodong → Taipei (Freeway 5)",
+     "category": "travel",
+     "duration": 75,
+     "optional": false,
+     "driverNotes": "提早出發，避開雪山隧道中午塞車。",
+     "driverTitle": "羅東 → 台北（國道5號）",
+     "originalStart": 510
+    },
+    {
+     "id": "v2-12-locofood",
+     "notes": "Crispy iron-skillet rolled egg pancakes (danbing), hash browns and iced milk teas before the midday rush.",
+     "title": "Brunch · LOCOFOOD 樂口福",
+     "category": "food",
+     "duration": 60,
+     "optional": false,
+     "driverNotes": "鐵板蛋餅、薯餅、冰奶茶。",
+     "driverTitle": "樂口福 早午餐",
+     "originalStart": 585
+    },
+    {
+     "id": "56ea3575-eb73-4723-8282-ae4b5813d43a",
+     "leg": true,
+     "notes": "About 4 min by car (2.2 km), plus 10 min for parking and getting the kids in and out. Added automatically.",
+     "title": "Drive to Zhongxiao Dunhua boutiques",
+     "category": "travel",
+     "duration": 15
+    },
+    {
+     "id": "v2-12-boutiques",
+     "notes": "~8-minute drive.\nFor you: independent fashion boutiques, Korean apparel and jewellery studios around Lane 161 (Hutong), Lane 177 and Lane 181.\nFor husband & kids: Lilliane Bakery or COFFEE LAW for pastries and drinks, with outdoor play and benches at Liugong Park.",
+     "title": "Zhongxiao Dunhua boutiques (Lane 161 / Hutong)",
+     "category": "shopping",
+     "duration": 180,
+     "optional": false,
+     "driverNotes": "車程約8分鐘。媽媽逛161巷（胡同）、177巷、181巷的服飾和飾品店；爸爸和孩子在附近麵包店、咖啡店或六宮公園休息。",
+     "driverTitle": "忠孝敦化 巷弄商圈（161巷）",
+     "originalStart": 645
+    },
+    {
+     "id": "v2-12-to-huashan",
+     "notes": "",
+     "title": "Regroup and drive to Huashan 1914 (~7 min)",
+     "category": "travel",
+     "duration": 15,
+     "optional": false,
+     "driverTitle": "前往華山1914文化創意產業園區",
+     "originalStart": 825
+    },
+    {
+     "id": "v2-12-wooderful",
+     "notes": "Dedicated 2-hour indoor session: interactive wooden games, gravity marble runs, balance bridges and music box displays.",
+     "title": "Wooderful life · Huashan 1914",
+     "category": "kids",
+     "duration": 120,
+     "optional": false,
+     "driverNotes": "約兩小時室內遊玩：木製遊戲、彈珠台、平衡橋、音樂盒。",
+     "driverTitle": "Wooderful life（華山1914）",
+     "originalStart": 840
+    },
+    {
+     "id": "v2-12-to-hotel",
+     "notes": "",
+     "title": "Drive to the Taipei hotel",
+     "category": "travel",
+     "duration": 15,
+     "optional": false,
+     "driverTitle": "前往晴美公寓酒店",
+     "originalStart": 960
+    },
+    {
+     "id": "v2-12-hotel",
+     "notes": "1-hour rest and nap window for the toddler.",
+     "place": {
+      "id": "jolley",
+      "name": "Jolley Hotel",
+      "nameZh": "晴美公寓酒店",
+      "source": "https://www.taiwanstay.net.tw/TSA/web_page/TSA020200.jsp?hohi_id=2003",
+      "address": "臺北市中山區林森北路568號",
+      "checked": "2026-10-26",
+      "bookingUrl": "https://www.jolleyhotels.com/",
+      "bookingNote": "Accommodation reservation needed; confirm your room and dates.",
+      "description": "Apartment-style hotel in Taipei with living areas and kitchen facilities.",
+      "bookingLabel": "Hotel & reservations",
+      "bookingNoteZh": "住宿需訂房，請確認日期與房型。",
+      "descriptionZh": "設有客廳及廚房設備的台北公寓式酒店。"
+     },
+     "title": "Check in · Jolley Hotel · rest & toddler nap",
+     "category": "hotel",
+     "duration": 60,
+     "optional": false,
+     "driverNotes": "休息約1小時，讓兩歲孩子午睡。",
+     "driverTitle": "晴美公寓酒店 入住休息",
+     "originalStart": 975
+    },
+    {
+     "id": "v2-12-to-shilin",
+     "notes": "",
+     "title": "Drive to Shilin Night Market",
+     "category": "travel",
+     "duration": 30,
+     "optional": false,
+     "driverTitle": "前往士林夜市",
+     "originalStart": 1035
+    },
+    {
+     "id": "v2-12-shilin",
+     "notes": "Early arrival allows smooth stroller navigation before peak crowds. Stroll the carnival game stalls (pinball, balloon darts) and enjoy a street-food dinner.",
+     "place": {
+      "id": "shilin",
+      "name": "Shilin Night Market",
+      "nameZh": "士林夜市",
+      "source": "https://www.tcma.gov.taipei/News_Content.aspx?n=1A4C7120ABFD0F9F&s=80903C918A9F93E3&sms=26C5BF03E7963F4E",
+      "address": "臺北市士林區基河路101號（士林市場）",
+      "checked": "2026-10-26",
+      "bookingUrl": "",
+      "bookingNote": "Food, games and shopping are paid separately.",
+      "description": "Night-market food and shopping around Shilin Market; agree on a specific meeting point.",
+      "bookingLabel": "",
+      "bookingNoteZh": "餐飲、遊戲及購物另行付費。",
+      "descriptionZh": "士林市場周邊的夜市美食及購物街區，請約定明確集合點。"
+     },
+     "title": "Dinner · Shilin Night Market (士林夜市)",
+     "category": "food",
+     "duration": 120,
+     "optional": false,
+     "driverNotes": "早點到，人少比較好推嬰兒車。逛遊戲攤位、吃小吃當晚餐。",
+     "driverTitle": "士林夜市 晚餐",
+     "originalStart": 1065
+    }
+   ],
+   "start": 510,
+   "region": "Luodong → Taipei"
+  },
+  {
+   "end": 1320,
+   "date": "2026-12-13",
+   "name": "Until next time",
+   "cards": [
+    {
+     "id": "activity-7-0",
+     "notes": "🧳 Wake Up & Pack: Perform final bag checks. Skip all city breakfast stops to protect your international flight timeline.",
+     "title": "Wake up & final bag checks",
+     "category": "hotel",
+     "duration": 30,
+     "optional": false,
+     "estimated": false,
+     "originalStart": 375
+    },
+    {
+     "id": "activity-7-1",
+     "leg": true,
+     "mode": "drive",
+     "notes": "🚗 Private Airport Transfer: Private 9-seater charter picks you up directly at your hotel lobby door and drives straight to the terminal.",
+     "title": "Private airport transfer",
+     "category": "travel",
+     "duration": 45,
+     "optional": false,
+     "estimated": false,
+     "originalStart": 405
+    },
+    {
+     "id": "activity-7-2",
+     "notes": "🛫 Airport Check-In: Arrive at Taoyuan International Airport Terminal 2. Check in bags, pass security with your double stroller, and grab fresh pastries inside the departure lounge. Flight EVA Air BR 215 (TPE ➔ SIN) departs cleanly at 09:35 AM.",
+     "title": "Airport check-in · EVA Air BR 215",
+     "category": "travel",
+     "duration": 125,
+     "optional": false,
+     "estimated": false,
+     "originalStart": 450
+    }
+   ],
+   "start": 375,
+   "region": "Taipei → Singapore"
+  }
+ ],
+ "travelTidy": 1,
+ "scheduleVersion": 2,
+ "airportMorningAdded": true
+}
