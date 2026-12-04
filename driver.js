@@ -24,8 +24,9 @@
     if(data.error)throw Error();next=data.trip;nextRevision=data.revision;
    }else{
     let saved;try{saved=localStorage.getItem('little-orbit-copy-v1')}catch{}
-    next=saved?JSON.parse(saved):await json('trip.json');
-    if(!saved)for(const d of next.days){let cursor=d.start;const cards=[];for(const c of d.cards){if(c.originalStart>cursor)cards.push({title:'A little breathing room',notes:'',category:'break',duration:c.originalStart-cursor});cards.push(c);cursor=(c.originalStart??cursor)+c.duration}d.cards=cards}
+    let seeded=null;if(!saved)seeded=await json('seed-trip.json').catch(()=>null);
+    next=saved?JSON.parse(saved):seeded??await json('trip.json');
+    if(!saved&&!seeded)for(const d of next.days){let cursor=d.start;const cards=[];for(const c of d.cards){if(c.originalStart>cursor)cards.push({title:'A little breathing room',notes:'',category:'break',duration:c.originalStart-cursor});cards.push(c);cursor=(c.originalStart??cursor)+c.duration}d.cards=cards}
     nextRevision=JSON.stringify(next);
    }
    if(!valid(next))throw Error();
