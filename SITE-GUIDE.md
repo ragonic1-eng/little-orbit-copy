@@ -606,7 +606,7 @@ What this means exactly:
 - Requests **without** an Origin header, such as scripts or curl, pass this check. That is why the trip key and the trusted flag are the real lock, as google.mjs:96-97 says.
 - Changing `ALLOWED_ORIGIN` to a new address makes the old GitHub Pages address stop working. Only one can be allowed at a time.
 
-> **This copy is not affected.** An origin is only the scheme and host, never the path. So `https://ragonic1-eng.github.io/little-orbit-copy/` sends `Origin: https://ragonic1-eng.github.io` and passes this check, just like the original. What still limits Orbit and Google in this copy is the **trusted** flag (5.6): a shared trip created from this copy starts untrusted. The list below applies only when the site runs on localhost or another domain.
+> **This copy is not affected.** An origin is only the scheme and host, never the path. So `https://ragonic1-eng.github.io/little-orbit-copy/` sends `Origin: https://ragonic1-eng.github.io` and passes this check, just like the original. What still limits Orbit and Google in this copy is the **trusted** flag (5.3): a shared trip created from this copy starts untrusted. The list below applies only when the site runs on localhost or another domain.
 
 **From any address other than the allowed one:**
 
